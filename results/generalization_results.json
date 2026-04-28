@@ -1,0 +1,152 @@
+{
+  "unconstrained": {
+    "B": {
+      "stochastic": {
+        "map": "B",
+        "deterministic": false,
+        "success_rate": 23.0,
+        "collision_rate": 33.18975418278636,
+        "mean_length": 165.23
+      },
+      "greedy": {
+        "map": "B",
+        "deterministic": true,
+        "success_rate": 3.0,
+        "collision_rate": 95.67999999999999,
+        "mean_length": 194.23
+      }
+    },
+    "C": {
+      "stochastic": {
+        "map": "C",
+        "deterministic": false,
+        "success_rate": 11.0,
+        "collision_rate": 41.680865549266194,
+        "mean_length": 186.33
+      },
+      "greedy": {
+        "map": "C",
+        "deterministic": true,
+        "success_rate": 3.0,
+        "collision_rate": 95.57,
+        "mean_length": 194.17
+      }
+    },
+    "D": {
+      "stochastic": {
+        "map": "D",
+        "deterministic": false,
+        "success_rate": 23.0,
+        "collision_rate": 33.41941748808129,
+        "mean_length": 170.14
+      },
+      "greedy": {
+        "map": "D",
+        "deterministic": true,
+        "success_rate": 0.0,
+        "collision_rate": 98.34,
+        "mean_length": 200.0
+      }
+    }
+  },
+  "standard": {
+    "B": {
+      "stochastic": {
+        "map": "B",
+        "deterministic": false,
+        "success_rate": 72.0,
+        "collision_rate": 9.461345778684791,
+        "mean_length": 123.89
+      },
+      "greedy": {
+        "map": "B",
+        "deterministic": true,
+        "success_rate": 0.0,
+        "collision_rate": 10.915,
+        "mean_length": 200.0
+      }
+    },
+    "C": {
+      "stochastic": {
+        "map": "C",
+        "deterministic": false,
+        "success_rate": 74.0,
+        "collision_rate": 7.543847305540051,
+        "mean_length": 115.5
+      },
+      "greedy": {
+        "map": "C",
+        "deterministic": true,
+        "success_rate": 1.0,
+        "collision_rate": 14.899999999999999,
+        "mean_length": 198.05
+      }
+    },
+    "D": {
+      "stochastic": {
+        "map": "D",
+        "deterministic": false,
+        "success_rate": 80.0,
+        "collision_rate": 7.386093048477886,
+        "mean_length": 109.19
+      },
+      "greedy": {
+        "map": "D",
+        "deterministic": true,
+        "success_rate": 0.0,
+        "collision_rate": 10.95,
+        "mean_length": 200.0
+      }
+    }
+  },
+  "curriculum": {
+    "B": {
+      "stochastic": {
+        "map": "B",
+        "deterministic": false,
+        "success_rate": 48.0,
+        "collision_rate": 8.095889478025716,
+        "mean_length": 144.92
+      },
+      "greedy": {
+        "map": "B",
+        "deterministic": true,
+        "success_rate": 1.0,
+        "collision_rate": 15.934999999999999,
+        "mean_length": 198.06
+      }
+    },
+    "C": {
+      "stochastic": {
+        "map": "C",
+        "deterministic": false,
+        "success_rate": 61.0,
+        "collision_rate": 7.234517260994303,
+        "mean_length": 127.11
+      },
+      "greedy": {
+        "map": "C",
+        "deterministic": true,
+        "success_rate": 0.0,
+        "collision_rate": 12.9,
+        "mean_length": 200.0
+      }
+    },
+    "D": {
+      "stochastic": {
+        "map": "D",
+        "deterministic": false,
+        "success_rate": 60.0,
+        "collision_rate": 7.153285875758687,
+        "mean_length": 131.79
+      },
+      "greedy": {
+        "map": "D",
+        "deterministic": true,
+        "success_rate": 3.0,
+        "collision_rate": 10.93,
+        "mean_length": 194.2
+      }
+    }
+  }
+}
